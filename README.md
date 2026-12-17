@@ -7,7 +7,7 @@
 Audit penjelasan model pemenang UTS (XGBoost) dan MLP Tugas 10 dengan TreeSHAP, SHAP untuk MLP, dan LIME.
 
 Tugas mata kuliah Pembelajaran Mesin, Universitas Nusa Mandiri, kelas 12.8A.12, Kelompok 01: Heriyanto (12250129) dan
-Ahmad Faozi (12250156). Tenggat Kamis, 3 Desember 2026.
+Ahmad Faozi (12250156). Dikumpulkan 3 Desember 2026.
 
 Masalah prediksi yang sama sejak Tugas 02: dari nilai rapor tahun ajaran *t*, apakah seorang siswa akan masuk 25% nilai
 terendah angkatannya pada semester ganjil *t+1*? Klasifikasi biner, y = 1 berisiko, y = 0 aman.
@@ -43,7 +43,7 @@ artifact `executed-notebook`.
 Explains the winning midterm model (XGBoost) and the Assignment 10 MLP with TreeSHAP, SHAP for the MLP and LIME.
 
 Coursework for Machine Learning (Pembelajaran Mesin), Universitas Nusa Mandiri, class 12.8A.12, Group 01: Heriyanto
-(12250129) and Ahmad Faozi (12250156). Due Thursday, 3 December 2026.
+(12250129) and Ahmad Faozi (12250156). Submitted on 3 December 2026.
 
 The prediction problem is the same since Assignment 02: from a student's report-card scores in school year *t*, will the
 student fall into the bottom 25% of their cohort in the odd semester of *t+1*? Binary classification, y = 1 at risk,
